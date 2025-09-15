@@ -1,0 +1,10 @@
+{
+    "name": "user_p4/homework10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "UserP4\\Homework10\\": "src/"
+        }
+    },
+    "require": {}
+}
